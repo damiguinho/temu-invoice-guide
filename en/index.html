@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to download your Temu invoices and receipts for bookkeeping</title>
+<meta name="description" content="Need your Temu invoices and receipts for bookkeeping? Learn the difference between a receipt and an invoice on Temu, and how to get them all at once.">
+<link rel="canonical" href="https://damiguinho.github.io/temu-invoice-guide/en/">
+<link rel="alternate" hreflang="en" href="https://damiguinho.github.io/temu-invoice-guide/en/">
+<link rel="alternate" hreflang="pt-PT" href="https://damiguinho.github.io/temu-invoice-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to download your Temu invoices and receipts for bookkeeping">
+<meta property="og:description" content="On Temu, receipts and invoices are different things. Here is how to get the documents for your orders, by hand or all at once.">
+<meta property="og:url" content="https://damiguinho.github.io/temu-invoice-guide/en/">
+<style>
+  :root { --teal: #0f766e; --ink: #1f2937; --muted: #6b7280; --bg: #ffffff; --soft: #f0fdfa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.35rem; margin: 2.25rem 0 .5rem; }
+  a { color: var(--teal); }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: .35rem 0; }
+  .lang { text-align: right; font-size: .9rem; margin-bottom: 1rem; }
+  .cta { display: inline-block; background: var(--teal); color: #fff; text-decoration: none; padding: .7rem 1.2rem; border-radius: 8px; font-weight: 600; margin: .5rem 0; }
+  .cta:hover { background: #115e59; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; color: var(--muted); font-size: .9rem; }
+  code { background: #f3f4f6; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+<div class="lang"><a href="../" hreflang="pt-PT">Português</a></div>
+<article>
+
+<h1>How to download your Temu invoices and receipts for bookkeeping</h1>
+
+<p>If you buy from Temu for your business (or you just want your expenses in order), sooner or later the moment comes: your accountant asks for the supporting documents, and you have dozens of orders spread over months.</p>
+
+<p>Temu has no "download everything" button. Each order has its own page, and that is where you find the receipt and, when there is one, the invoice. This guide explains what to expect, how to do it by hand, and how to speed it up.</p>
+
+<h2>A receipt and an invoice are not the same thing</h2>
+
+<p>It helps to understand the difference first, because Temu works differently from what many people expect:</p>
+
+<ul>
+  <li><strong>The order receipt</strong> shows what you bought, from whom, how much you paid and how. Every order has one.</li>
+  <li><strong>The invoice</strong> is the tax document. On Temu it is issued by the <strong>seller</strong>, and not every order has one. So for many orders you will only find the receipt.</li>
+</ul>
+
+<p>If you need an invoice and the order does not have one, the place to start is asking the seller for it through Temu itself. What counts as valid proof of purchase depends on your type of business and your country, so ask your accountant what they accept.</p>
+
+<h2>By hand (fine for a few orders)</h2>
+
+<ol>
+  <li>Sign in to your Temu account and open your orders list.</li>
+  <li>Open one order at a time.</li>
+  <li>Find the receipt and, if there is one, the invoice for that order, and save the PDF.</li>
+  <li>Rename the file with the date and amount so you can find it later.</li>
+  <li>Repeat for every order.</li>
+</ol>
+
+<p>For 3 or 4 orders that is reasonable. For a whole year it is an afternoon gone, and it is easy to miss one.</p>
+
+<h2>All at once, with a browser extension</h2>
+
+<p>I built a Chrome extension, <strong>Bulk Receipts &amp; Invoices for Temu</strong>, because I got tired of doing this by hand. (Full disclosure: I am the author.)</p>
+
+<p>How it works:</p>
+
+<ol>
+  <li>Install the extension and open your orders page on Temu.</li>
+  <li>Pick the period (this year, last year, the last 12 months, or all time).</li>
+  <li>Click "Download receipts &amp; invoices".</li>
+</ol>
+
+<p>Files get clean names in the format <code>date_order-number_amount.pdf</code> and land in your Downloads folder.</p>
+
+<p><strong>What the free version gives you:</strong></p>
+
+<ul>
+  <li>See how much you spent on Temu in any date range: what you paid, what was refunded and what you really spent, plus spending per month.</li>
+  <li>Download your first 5 orders, as separate PDFs.</li>
+  <li>A list of orders that failed, with a Retry button.</li>
+</ul>
+
+<p><strong>The paid version (19 EUR per year):</strong></p>
+
+<ul>
+  <li>No order limit.</li>
+  <li>Everything in one ZIP file.</li>
+  <li>A CSV summary (date, order number, amount, currency, file names) that your accountant can open in Excel.</li>
+</ul>
+
+<h2>Good to know before you use it</h2>
+
+<ul>
+  <li><strong>The receipt PDF is generated by the extension</strong> from the data on Temu's receipt page, and says so in its footer. <strong>The invoice PDF is Temu's own file</strong>, exactly as Temu serves it.</li>
+  <li><strong>Not every order has an invoice</strong>, for the reasons above. The extension downloads the ones that exist.</li>
+  <li><strong>It works only with the session you already have open.</strong> It never asks for or stores your password, and it has no server and no analytics: your files go from Temu to your Downloads folder and nowhere else.</li>
+  <li><strong>It waits 1 to 2 seconds between requests</strong>, so it does not hammer the site.</li>
+  <li><strong>If Temu changes its site, the extension may stop working</strong> until it is updated.</li>
+  <li>Temu's Terms of Use may restrict automated access to your account. Use it for your own orders, at your own discretion.</li>
+</ul>
+
+<p>I have no affiliation with Temu. Temu is a trademark of its respective owner.</p>
+
+<h2>For the accountant</h2>
+
+<p>If you are the one receiving these files: the CSV from the paid version has one row per order, with the date, order number, amount and currency, and the names of the matching PDFs. You can check everything at once instead of opening each PDF.</p>
+
+<h2>Try it</h2>
+
+<p>The free version is enough to test it with your first 5 orders and see your total spending:</p>
+
+<p><a class="cta" href="https://chromewebstore.google.com/detail/kjgaojlbgihefkhchjjdmhnfoacajodk?utm_source=article_en">Install from the Chrome Web Store</a></p>
+
+<p>If something is missing, or does not work on your account, write to me at <a href="mailto:david.amiguinho@gmail.com">david.amiguinho@gmail.com</a>. Every reply helps me improve the extension.</p>
+
+</article>
+
+<footer>
+  Last updated: 21 December 2026. Not affiliated with Temu. Temu is a trademark of its respective owner.
+</footer>
+</main>
+</body>
+</html>
