@@ -19,6 +19,7 @@
   main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
   h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 1rem; }
   h2 { font-size: 1.35rem; margin: 2.25rem 0 .5rem; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .25rem; }
   a { color: var(--teal); }
   ul, ol { padding-left: 1.4rem; }
   li { margin: .35rem 0; }
@@ -28,6 +29,71 @@
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; color: var(--muted); font-size: .9rem; }
   code { background: #f3f4f6; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-PT",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como descarrego a fatura de uma encomenda da Temu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Entra na tua conta, abre a lista das encomendas e abre a encomenda que queres. Na página da encomenda procura o recibo e, se existir, a fatura, e guarda o PDF. Nem todas as encomendas têm fatura."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre recibo e fatura na Temu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O recibo mostra o que compraste e quanto pagaste, e existe para todas as encomendas. A fatura é o documento fiscal e, na Temu, é emitida pelo vendedor, por isso muitas encomendas só têm recibo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A Temu emite fatura com NIF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Há clientes em Portugal que relatam dificuldade em obter fatura com NIF, e não posso garantir que consigas. A fatura é emitida pelo vendedor: podes pedi-la através da Temu e perguntar ao teu contabilista o que aceita como comprovativo na tua situação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso descarregar todas as faturas e recibos da Temu de uma vez?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não encontrei na Temu nenhum botão para isso. A extensão Bulk Receipts & Invoices for Temu descarrega os recibos e as faturas de um período de uma só vez. As primeiras 5 encomendas são grátis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A extensão pede a minha palavra-passe da Temu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Funciona só com a sessão que já tens aberta, nunca pede nem guarda a palavra-passe, e não tem servidor próprio nem estatísticas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funciona no telemóvel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. É uma extensão do Chrome para computador (Windows, Mac ou Linux). O Chrome do telemóvel não aceita extensões."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O recibo em PDF da extensão serve como comprovativo fiscal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O PDF do recibo é gerado pela extensão a partir dos dados da página do recibo da Temu, e diz-o no rodapé. O PDF da fatura é o ficheiro da própria Temu. O que o teu contabilista aceita depende da tua situação, por isso pergunta-lhe a ele."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <main>
@@ -112,6 +178,29 @@
 
 <p>Se és tu quem recebe estes ficheiros: o CSV da versão paga tem uma linha por encomenda, com a data, o número, o valor e a moeda, e os nomes dos PDF correspondentes. Dá para conferir tudo de uma vez, em vez de abrir os PDF um a um.</p>
 
+<h2>Perguntas frequentes</h2>
+
+<h3>Como descarrego a fatura de uma encomenda da Temu?</h3>
+<p>Entra na tua conta, abre a lista das encomendas e abre a encomenda que queres. Na página da encomenda procura o recibo e, se existir, a fatura, e guarda o PDF. Nem todas as encomendas têm fatura.</p>
+
+<h3>Qual é a diferença entre recibo e fatura na Temu?</h3>
+<p>O recibo mostra o que compraste e quanto pagaste, e existe para todas as encomendas. A fatura é o documento fiscal e, na Temu, é emitida pelo vendedor, por isso muitas encomendas só têm recibo.</p>
+
+<h3>A Temu emite fatura com NIF?</h3>
+<p>Há clientes em Portugal que relatam dificuldade em obter fatura com NIF, e não posso garantir que consigas. A fatura é emitida pelo vendedor: podes pedi-la através da Temu e perguntar ao teu contabilista o que aceita como comprovativo na tua situação.</p>
+
+<h3>Posso descarregar todas as faturas e recibos da Temu de uma vez?</h3>
+<p>Não encontrei na Temu nenhum botão para isso. A extensão Bulk Receipts &amp; Invoices for Temu descarrega os recibos e as faturas de um período de uma só vez. As primeiras 5 encomendas são grátis.</p>
+
+<h3>A extensão pede a minha palavra-passe da Temu?</h3>
+<p>Não. Funciona só com a sessão que já tens aberta, nunca pede nem guarda a palavra-passe, e não tem servidor próprio nem estatísticas.</p>
+
+<h3>Funciona no telemóvel?</h3>
+<p>Não. É uma extensão do Chrome para computador (Windows, Mac ou Linux). O Chrome do telemóvel não aceita extensões.</p>
+
+<h3>O recibo em PDF da extensão serve como comprovativo fiscal?</h3>
+<p>O PDF do recibo é gerado pela extensão a partir dos dados da página do recibo da Temu, e diz-o no rodapé. O PDF da fatura é o ficheiro da própria Temu. O que o teu contabilista aceita depende da tua situação, por isso pergunta-lhe a ele.</p>
+
 <h2>Experimentar</h2>
 
 <p>A versão grátis chega para testar com as primeiras 5 encomendas e ver o gasto total:</p>
@@ -123,7 +212,7 @@
 </article>
 
 <footer>
-  Última atualização: 6 de dezembro de 2026. Sem ligação à Temu. Temu é uma marca do respetivo titular.
+  Última atualização: 22 de dezembro de 2026. Sem ligação à Temu. Temu é uma marca do respetivo titular.
   Esta página conta visitas de forma anónima, sem cookies (GoatCounter).
 </footer>
 </main>
